@@ -1,5 +1,5 @@
 plugins {
-    id 'net.fabricmc.fabric-loom' version '1.15.4'
+    id 'net.fabricmc.fabric-loom' version '1.18.2'
     id 'maven-publish'
 }
 
@@ -26,8 +26,8 @@ dependencies {
     // To change the versions see the gradle.properties file
     minecraft "com.mojang:minecraft:${project.minecraft_version}"
     implementation "net.fabricmc:fabric-loader:${project.loader_version}"
-    compileOnly "maven.modrinth:modmenu:20.0.0-beta.3"
-    localRuntime "maven.modrinth:modmenu:20.0.0-beta.3"
+    compileOnly "maven.modrinth:modmenu:21.0.0-beta.1"
+    localRuntime "maven.modrinth:modmenu:21.0.0-beta.1"
 }
 
 processResources {
